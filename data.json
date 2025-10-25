@@ -1,0 +1,35 @@
+{
+  "profile": {
+    "name": "Princess",
+    "title": "👑 Princess Dev",
+    "bio": "A cosmic web developer exploring creativity across the Milky Way — blending galaxies of design and code ✨",
+    "about": "I love crafting interactive experiences inspired by stars and space. I believe design should feel like a cosmic journey — filled with color, depth, and endless wonder.",
+    "image": "pri.jpg"
+  },
+
+  "gallery": [
+    { "title": "Starfield Design", "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=400" },
+    { "title": "Cosmic UI", "image": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=400" },
+    { "title": "Nebula Code", "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=400" },
+    { "title": "Milky Way Dream", "image": "https://images.unsplash.com/photo-1447433819943-74a20887a81e?w=400" }
+  ],
+
+  "skills": [
+    { "name": "HTML & CSS", "level": "90%" },
+    { "name": "JavaScript", "level": "80%" },
+    { "name": "UI/UX Design", "level": "85%" },
+    { "name": "Animation & Visual FX", "level": "75%" }
+  ],
+
+  "journal": [
+    { "title": "🌠 Cosmic Calm", "text": "Sometimes I code while stargazing — every function feels like orbiting a new idea." },
+    { "title": "🚀 Light Years of Learning", "text": "Every bug is a black hole of opportunity — dive in, and you'll find stars of wisdom." },
+    { "title": "🌙 The Glow of Creativity", "text": "Designs shine brightest when you add your own cosmic touch." }
+  ],
+
+  "contact": {
+    "email": "princess@example.com",
+    "github": "https://github.com/princessdev",
+    "instagram": "https://instagram.com/princessdev"
+  }
+}
